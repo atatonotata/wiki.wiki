@@ -8,6 +8,4 @@ Notifications on: 
 | | |
 | --- | --- |
 | ESTIMATED TIME | 50 hours |
-| PRIORITY | MEDIUM |
 | WORK LOAD | Back-end |
-| ESITMATED TIME OF DELIVERY | March 2021 |
