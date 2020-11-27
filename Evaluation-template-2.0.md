@@ -6,6 +6,4 @@ Make it easy to share evaluation templates.
 | | |
 | --- | --- |
 | ESTIMATED TIME | 50 hours |
-| PRIORITY | MEDIUM |
 | WORK LOAD | Front-end, UX |
-| ESITMATED TIME OF DELIVERY | February 2021 |
