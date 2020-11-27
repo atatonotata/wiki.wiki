@@ -4,6 +4,4 @@ Invite external network / expert to evaluate a startup for you. You share an inv
 | | |
 | --- | --- |
 | ESTIMATED TIME | 60 hours |
-| PRIORITY | LOW |
 | WORK LOAD | Back-end |
-| ESITMATED TIME OF DELIVERY | April 2021 |
