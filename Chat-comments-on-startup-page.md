@@ -3,6 +3,4 @@ Like the chat that is on the group page, we will add a chat on the startup page 
 | | |
 | --- | --- |
 | ESTIMATED TIME | 60 hours |
-| PRIORITY | MEDIUM |
 | WORK LOAD | Front-end |
-| ESITMATED TIME OF DELIVERY | January 2021 |
