@@ -5,6 +5,4 @@ Visualise progress and summary. Visualise how this startups score compared to ot
 | | |
 | --- | --- |
 | ESTIMATED TIME | 60 hours |
-| PRIORITY | MEDIUM |
 | WORK LOAD | UX, Front-end |
-| ESITMATED TIME OF DELIVERY | March 2021 |
