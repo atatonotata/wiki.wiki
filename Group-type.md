@@ -5,6 +5,4 @@ We need to make it possible to tailor the groups for these needs. This is import
 | | |
 | --- | --- |
 | ESTIMATED TIME | 100 hours |
-| PRIORITY | LOW |
 | WORK LOAD | Product, Back-end, Front-end |
-| ESITMATED TIME OF DELIVERY | April 2021 |
