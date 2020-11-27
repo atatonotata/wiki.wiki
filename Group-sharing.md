@@ -5,6 +5,4 @@ We need to make it possible to decide which evaluations you want to share with a
 | | |
 | --- | --- |
 | ESTIMATED TIME | 70 hours |
-| PRIORITY | HIGH |
 | WORK LOAD | Back-end |
-| ESITMATED TIME OF DELIVERY | January 2021 |
