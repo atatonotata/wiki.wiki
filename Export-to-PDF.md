@@ -6,6 +6,4 @@ If you have collected several evaluations from other people through groups you s
 | | |
 | --- | --- |
 | ESTIMATED TIME | 60 hours |
-| PRIORITY | MEDIUM |
 | WORK LOAD | Back-end, Front-end, UX |
-| ESITMATED TIME OF DELIVERY | February 2021 |
