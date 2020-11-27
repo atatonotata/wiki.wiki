@@ -8,6 +8,4 @@ Receivers of this link will be able to view it without creating an account with 
 | | |
 | --- | --- |
 | ESTIMATED TIME | 50 hours |
-| PRIORITY | HIGH |
 | WORK LOAD | Front-end, UX |
-| ESITMATED TIME OF DELIVERY | End November 2020 |
