@@ -1,4 +1,5 @@
-Send pre populated email to startups from Notata: • Book a meeting
+Send pre populated email to startups from Notata: 
+* Book a meeting
 * Fill in facts
 * Reject
 
